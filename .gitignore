@@ -1,0 +1,20 @@
+# Inbox — fleeting/private notes, never commit
+01-Inbox/
+
+# Obsidian per-machine state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/.trash/
+
+# Obsidian plugin data — may contain API keys / secrets
+.obsidian/plugins/*/data.json
+
+# Editor / local tooling
+.vscode/
+.kiro/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

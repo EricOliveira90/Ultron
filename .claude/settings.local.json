@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(PYTHONIOENCODING=utf-8 notebooklm status:*)",
+      "Bash(PYTHONIOENCODING=utf-8 notebooklm create:*)",
+      "Bash(PYTHONIOENCODING=utf-8 notebooklm use:*)",
+      "Bash(PYTHONIOENCODING=utf-8 notebooklm source:*)",
+      "Bash(PYTHONIOENCODING=utf-8 notebooklm ask:*)",
+      "Read(//c/Users/ueolivei/.claude/**)",
+      "Read(//c/Users/ueolivei/.claude/plugins/**)",
+      "Bash(notebooklm notebook:*)",
+      "Bash(notebooklm:*)"
+    ]
+  }
+}
